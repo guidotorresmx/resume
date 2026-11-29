@@ -2,22 +2,22 @@
 <html class="appearance-dark" lang="en">
   <head>
     <meta charset="UTF-8">
-    <title></title>
-    <meta name="description" content="dark">
-    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, initial-scale=1">
+    <title>Marco Guido — Resume</title>
+    <meta name="description" content="Marco Guido — Back-end Developer. Interactive resume and downloadable PDF.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="./assets/logo-rounded.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap">
     <link rel="stylesheet" href="./style/common/bulma.css">
     <link rel="stylesheet" href="./style/common/helper.css">
     <link rel="stylesheet" href="./style/base.css">
     <script src="https://kit.fontawesome.com/3db42f4d76.js" crossorigin="anonymous" defer></script>
     <script src="./js/nav.js" defer></script>
-    <!--link(rel='stylesheet' href='https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css')-->
-    <!--link(rel='stylesheet' href='https://fonts.googleapis.com/icon?family=Material+Icons')-->
-    <!--script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js' crossorigin='anonymous')-->
   </head>
-  <body class="is-flex is-flex-direction-column"> 
-    <nav class="header-widget navbar is-fixed-top is-hidden-print is-dark active" id="navbar" role="navigation" aria-label="main navigation">
-      <div class="navbar-brand is-dark"><a class="navbar-item has-text-centered-mobile is-dark" href="https://www.guidotorres.mx">
+  <body class="is-flex is-flex-direction-column">
+    <nav class="header-widget navbar is-fixed-top is-hidden-print is-dark" id="navbar" role="navigation" aria-label="main navigation">
+      <div class="navbar-brand is-dark"><a class="navbar-item brand-link is-dark" href="https://www.guidotorres.mx">
           <svg id="logo-brand" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 500 411">
             <defs>
               <style>.cls-1{fill:#f58a78;}.cls-2{fill:#9477f5;}.cls-3{fill:#825ff5;}.cls-4{fill:#7047f5;}</style>
@@ -34,11 +34,11 @@
             <g id="arrow3">
               <path class="cls-4" d="M443.26,155.92,393.73,9.09a11.88,11.88,0,0,0-15.06-7.46L271.33,37.84,231.84,51.16a11.88,11.88,0,0,0-7.46,15.06l3.4,10.08a174.84,174.84,0,0,1,17.63,12,11.75,11.75,0,0,0,10.94,1.77L300.08,75.3l50.54-17a11.87,11.87,0,0,1,15.05,7.46L400.93,170.2A11.87,11.87,0,0,0,416,177.66L435.81,171A11.88,11.88,0,0,0,443.26,155.92Z"></path>
             </g>
-          </svg></a><a class="navbar-item has-text-centered-mobile is-dark is-flex is-flex-shrink-1 is-flex-grow-5 is-justify-content-center" href="https://www.guidotorres.mx">
-           guidotorresmx</a><a class="navbar-burger burger is-dark" role="button" aria-label="menu" aria-expanded="false" data-target="navbar-main"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></a></div>
+          </svg><span class="brand-name">guidotorresmx</span></a><a class="navbar-burger burger is-dark" role="button" aria-label="menu" aria-expanded="false" data-target="navbar-main"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></a></div>
       <div class="navbar-menu is-dark" id="navbar-main">
-        <div class="navbar-start has-text-centered-touch is-dark"><a class="navbar-item is-dark" href="https://www.guidotorres.mx/blog">Blog</a><a class="navbar-item is-dark" href="https://www.guidotorres.mx/blog/about">About</a><a class="navbar-item is-dark" href="https://www.guidotorres.mx/resume">Resume</a><a class="navbar-item is-dark is-flex is-justify-content-center" id="download-button" href="./assets/resume.pdf" download="MarcoGuido_Resume.pdf"><span class="tag post-item-tag is-flex is-justify-content-center is-inline"><i class="fas fa-file-download icon is-flex"></i></span></a><span class="navbar-item"></span><span class="navbar-item is-dark is-spaced"></span></div>
+        <div class="navbar-start has-text-centered-touch is-dark"><a class="navbar-item nav-pill is-dark" href="https://www.guidotorres.mx/blog">Blog</a><a class="navbar-item nav-pill is-dark" href="https://www.guidotorres.mx/blog/about">About</a><a class="navbar-item nav-pill is-active-nav is-dark" href="https://www.guidotorres.mx/resume">Resume</a><a class="navbar-item nav-pill is-dark" href="https://www.guidotorres.mx/landing/">Demo</a></div>
         <div class="navbar-end has-text-centered-mobile is-size-6-mobile is-dark is-spaced">
+          <div class="navbar-item is-dark"><a class="download-pill" id="download-button" href="./assets/resume.pdf" download="MarcoGuido_Resume.pdf" title="Download Resume PDF"><i class="fas fa-file-arrow-down" aria-hidden="true"></i><span>Download PDF</span></a></div>
           <div class="navbar-item is-dark">
             <div class="field is-grouped is-grouped-centered is-dark"><a class="button is-dark no-hover" title="twitter" target="_blank" rel="noopener nofollow" href="//twitter.com/guidotorresmx"><i class="fa fa-brands fa-twitter icon is-flex"></i></a><a class="button is-dark no-hover" title="github" target="_blank" rel="noopener nofollow" href="//github.com/guidotorresmx"><i class="fa fa-brands fa-github icon is-flex"></i></a><a class="button is-dark no-hover" title="instagram" target="_blank" rel="noopener nofollow" href="//www.instagram.com/guidotorresmx"><i class="fa fa-brands fa-instagram icon is-flex"></i></a><a class="button is-dark no-hover" title="linkedin" target="_blank" rel="noopener nofollow" href="//www.linkedin.com/in/guidotorresmx"><i class="fa fa-brands fa-linkedin icon is-flex"></i></a><a class="button is-dark no-hover" title="facebook" target="_blank" rel="noopener nofollow" href="//www.facebook.com/guidotorresmx"><i class="fa fa-brands fa-facebook icon is-flex"></i></a><a class="button is-dark no-hover" title="mail" target="_blank" rel="noopener nofollow" href="mailto:marco@guidotorres.mx"><i class="fa fa-solid fa-envelope-open icon is-flex"></i></a><a class="button is-dark no-hover" title="whatsapp" target="_blank" rel="noopener nofollow" href="//wa.me/+16479066194"><i class="fa fa-brands fa-whatsapp icon is-flex"></i></a><a class="button is-dark no-hover" title="telegram" target="_blank" rel="noopener nofollow" href="//t.me/guidotorresmx"><i class="fa fa-brands fa-telegram icon is-flex"></i></a>
             </div>
@@ -46,205 +46,201 @@
         </div>
       </div>
     </nav>
-    <main>
-      <article class="post-container is-flex is-justify-content-center section container is-max-widescreen pt-4 px-2"> 
-        <div class="columns is-variable is-1-tablet is-3-desktop-only is-2-widescreen is-full-width">
-          <aside class="general-info column is-4-tablet is-3-widescreen">
-            <main class="aside-card-container profile highlight">
-              <h3 class="username has-text-weight-bold">Marco Guido </h3>
-              <h3 class="has-text-weight-bold"><em> Back-end Developer </em></h3>
-            </main>
-            <main class="aside-card-container contact highlight">
-              <h4 class="has-text-weight-bold">Contact</h4>
-              <div class="highlight">
-                <h4>Address</h4>
-                <p class="has-text-right" id="address">Toronto, ON</p>
-                <h4>Phone</h4>
-                <p class="has-text-right" id="phone"> <a title="Phone number" href="tel:+1 (647) 906 6194">+1 (647) 906 6194 </a></p>
-                <h4>E-mail</h4>
-                <p class="has-text-right" id="email"> <a title="Email" href="mailto:marco@guidotorres.mx">marco@guidotorres.mx</a></p>
-                <h4>Linkedin</h4>
-                <p class="has-text-right" id="linkedin"> <a title="LinkedIn" href="https://www.linkedin.com/in/guidotorresmx">/guidotorresmx</a></p>
-                <h4>Website & Blog</h4>
-                <p class="has-text-right" id="website"> <a title="Website" href="https://www.guidotorres.mx">| guidotorres.mx</a></p>
-                <p class="has-text-right" id="blog"> <a title="Blog" href="https://www.guidotorres.mx/blog">| guidotorres.mx/blog</a></p>
+    <main class="resume-main">
+      <article class="post-container is-flex is-justify-content-center section container is-max-widescreen pt-5 px-3">
+        <div class="columns is-variable is-4-tablet is-5-desktop is-full-width">
+          <aside class="general-info column is-4-tablet is-4-desktop is-3-widescreen">
+            <section class="aside-card-container profile-card">
+              <div class="profile-header">
+                <div class="profile-avatar" aria-hidden="true">MG</div>
+                <div class="profile-titles">
+                  <h1 class="username">Marco Guido</h1>
+                  <p class="headline">Back-end Developer</p>
+                  <p class="location-line"><i class="fas fa-location-dot" aria-hidden="true"></i><span> Toronto, ON · Canada</span></p>
+                </div>
               </div>
-            </main>
-            <main class="aside-card-container summary highlight">
-              <h4 class="has-text-weight-bold">Summary</h4>
-              <div class="highlight">
-                <p class="has-text-justified highlight">Enthusiastic developer highly skilled in Python and C++, intermediate in C# and JavaScript. 5 years of professional experience in software development and a strong background in embedded electronics. Analytical, resourceful, problem-solving and detail-oriented.</p>
+              <div class="profile-actions is-hidden-print"><a class="resume-cta resume-cta--primary" href="./assets/resume.pdf" download="MarcoGuido_Resume.pdf"><i class="fas fa-download" aria-hidden="true"></i><span>Download PDF</span></a>
+                <button class="resume-cta resume-cta--secondary" type="button" onclick="window.print()"><i class="fas fa-print" aria-hidden="true"></i><span>Print</span></button>
               </div>
-            </main>
-            <main class="aside-card-container skills highlight">
-              <h4 class="has-text-weight-bold">Skills</h4>
-              <ul class="skills">
-                <li class="skill">
-                  <h4>Orchestration
-                    <ul class="has-text-centered"><span class="tag post-item-tag">Kubernetes</span><span class="tag post-item-tag"> Docker</span><span class="tag post-item-tag"> Airflow</span><span class="tag post-item-tag"> Helm</span>
-                    </ul>
-                  </h4>
-                </li>
-                <li class="skill">
-                  <h4>DB
-                    <ul class="has-text-centered"><span class="tag post-item-tag">MongoDB</span><span class="tag post-item-tag"> PostreSQL</span><span class="tag post-item-tag"> Redis</span>
-                    </ul>
-                  </h4>
-                </li>
-                <li class="skill">
-                  <h4>Machine Learning
-                    <ul class="has-text-centered"><span class="tag post-item-tag">Image Processing</span><span class="tag post-item-tag"> Evolutionary Algorithms</span>
-                    </ul>
-                  </h4>
-                </li>
-                <li class="skill">
-                  <h4>Programming
-                    <ul class="has-text-centered"><span class="tag post-item-tag">(Seasoned) Python and C++</span><span class="tag post-item-tag"> (Intermediate) LabView</span><span class="tag post-item-tag"> JS</span><span class="tag post-item-tag"> C#</span><span class="tag post-item-tag"> MATLAB </span>
-                    </ul>
-                  </h4>
-                </li>
-                <li class="skill">
-                  <h4>Cloud computing
-                    <ul class="has-text-centered"><span class="tag post-item-tag">AWS</span><span class="tag post-item-tag"> Azure</span>
-                    </ul>
-                  </h4>
-                </li>
-                <li class="skill">
-                  <h4>Tools
-                    <ul class="has-text-centered"><span class="tag post-item-tag">Bash</span><span class="tag post-item-tag"> PowerShell</span><span class="tag post-item-tag"> GIT</span>
-                    </ul>
-                  </h4>
-                </li>
+            </section>
+            <section class="aside-card-container summary-card">
+              <h3 class="card-section-title">Summary</h3>
+              <p class="summary-text">Enthusiastic developer highly skilled in Python and C++, intermediate in C# and JavaScript. 5 years of professional experience in software development and a strong background in embedded electronics. Analytical, resourceful, problem-solving and detail-oriented.</p>
+            </section>
+            <section class="aside-card-container contact-card">
+              <h3 class="card-section-title">Contact</h3>
+              <ul class="contact-list">
+                <li class="contact-row"><span class="contact-label">Location</span><span class="contact-value" id="address">Toronto, ON</span></li>
+                <li class="contact-row"><span class="contact-label">Phone</span><a class="contact-value" id="phone" title="Phone number" href="tel:+1 (647) 906 6194">+1 (647) 906 6194</a></li>
+                <li class="contact-row"><span class="contact-label">Email</span><a class="contact-value" id="email" title="Email" href="mailto:marco@guidotorres.mx">marco@guidotorres.mx</a></li>
+                <li class="contact-row"><span class="contact-label">LinkedIn</span><a class="contact-value" id="linkedin" title="LinkedIn" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/guidotorresmx">/guidotorresmx</a></li>
+                <li class="contact-row"><span class="contact-label">Website</span><a class="contact-value" id="website" title="Website" target="_blank" rel="noopener noreferrer" href="https://www.guidotorres.mx">guidotorres.mx</a></li>
+                <li class="contact-row"><span class="contact-label">Blog</span><a class="contact-value" id="blog" title="Blog" target="_blank" rel="noopener noreferrer" href="https://www.guidotorres.mx/blog">guidotorres.mx/blog</a></li>
               </ul>
-            </main>
-            <main class="aside-card-container interests highlight">
-              <h4 class="has-text-weight-bold">Interests</h4>
-              <ul class="has-text-centered highlight" id="interests">
-                <li class="interest"><span class="tag post-item-tag">Embedded Electronics</span></li>
-                <li class="interest"><span class="tag post-item-tag">Cloud Computing</span></li>
-                <li class="interest"><span class="tag post-item-tag">Microservices</span></li>
-                <li class="interest"><span class="tag post-item-tag">IoT</span></li>
+            </section>
+            <section class="aside-card-container skills-card">
+              <h3 class="card-section-title">Skills</h3>
+              <div class="skills-groups">
+                <div class="skill-group">
+                  <h4 class="skill-category">Orchestration</h4>
+                  <div class="tag-cloud"><span class="tag post-item-tag">Kubernetes</span><span class="tag post-item-tag">Docker</span><span class="tag post-item-tag">Airflow</span><span class="tag post-item-tag">Helm</span>
+                  </div>
+                </div>
+                <div class="skill-group">
+                  <h4 class="skill-category">DB</h4>
+                  <div class="tag-cloud"><span class="tag post-item-tag">MongoDB</span><span class="tag post-item-tag">PostreSQL</span><span class="tag post-item-tag">Redis</span>
+                  </div>
+                </div>
+                <div class="skill-group">
+                  <h4 class="skill-category">Machine Learning</h4>
+                  <div class="tag-cloud"><span class="tag post-item-tag">Image Processing</span><span class="tag post-item-tag">Evolutionary Algorithms</span>
+                  </div>
+                </div>
+                <div class="skill-group">
+                  <h4 class="skill-category">Programming</h4>
+                  <div class="tag-cloud"><span class="tag post-item-tag">(Seasoned) Python and C++</span><span class="tag post-item-tag">(Intermediate) LabView</span><span class="tag post-item-tag">JS</span><span class="tag post-item-tag">C#</span><span class="tag post-item-tag">MATLAB</span>
+                  </div>
+                </div>
+                <div class="skill-group">
+                  <h4 class="skill-category">Cloud computing</h4>
+                  <div class="tag-cloud"><span class="tag post-item-tag">AWS</span><span class="tag post-item-tag">Azure</span>
+                  </div>
+                </div>
+                <div class="skill-group">
+                  <h4 class="skill-category">Tools</h4>
+                  <div class="tag-cloud"><span class="tag post-item-tag">Bash</span><span class="tag post-item-tag">PowerShell</span><span class="tag post-item-tag">GIT</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="aside-card-container languages-card">
+              <h3 class="card-section-title">Languages</h3>
+              <ul class="language-list">
+                <li class="language-row"><span class="language-name">English</span><span class="language-level">Professional</span></li>
+                <li class="language-row"><span class="language-name">Spanish</span><span class="language-level">Native</span></li>
               </ul>
-            </main>
+            </section>
+            <section class="aside-card-container interests-card">
+              <h3 class="card-section-title">Interests</h3>
+              <div class="tag-cloud" id="interests"><span class="tag post-item-tag tag--violet">Embedded Electronics</span><span class="tag post-item-tag tag--violet">Cloud Computing</span><span class="tag post-item-tag tag--violet">Microservices</span><span class="tag post-item-tag tag--violet">IoT</span>
+              </div>
+            </section>
           </aside>
-          <section class="column">
+          <section class="column resume-content-col">
             <article class="work-history post-item-card">
-              <section class="content article-card-content p-4 pb-5">
-                <h2>Work History</h2>
-                <ul class="works">
-                  <li>
-                    <div class="work is-flex is-justify-content-space-between pb-0">
-                      <h4 class="is-inline">NDS Cognitive Labs</h4>
-                      <div class="is-inline dates">
-                        <time class="has-text-grey start-date">2019-08-01</time><span> -</span>
-                        <time class="has-text-grey end-date">2022-09-01</time>
+              <section class="content article-card-content">
+                <div class="section-heading-row"><span class="section-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></span>
+                  <h2>Work Experience</h2>
+                </div>
+                <ul class="timeline-list works">
+                  <li class="timeline-item">
+                    <div class="timeline-header">
+                      <div class="timeline-titles">
+                        <h3 class="role-title">Back-end Developer</h3>
+                        <p class="org-name">NDS Cognitive Labs</p>
+                      </div>
+                      <div class="date-pill">
+                        <time class="start-date">Aug 2019</time><span class="date-sep"> — </span>
+                        <time class="end-date">Sep 2022</time>
                       </div>
                     </div>
-                    <ul class="summary">
-                      <li class="statement">Collaborated on the development of all stages of artificial intelligence driven chatbots, designed for omnichannel and custom integrations.
- </li>
-                      <li class="statement">Created and modified multiple CI/CD pipelines in Azure, AWS, and on-premises environments.
- </li>
-                      <li class="statement">Updated and improved pre-existing ML solutions, adding new stages to pipelines and improving performance by implementing parallelization and cache-based technologies
- </li>
-                      <li class="statement">Revised, modularized, and updated old code bases to modern development standards, reducing operating costs and improving functionality. </li>
+                    <ul class="summary-bullets">
+                      <li class="statement">Collaborated on the development of all stages of artificial intelligence driven chatbots, designed for omnichannel and custom integrations.</li>
+                      <li class="statement">Created and modified multiple CI/CD pipelines in Azure, AWS, and on-premises environments.</li>
+                      <li class="statement">Updated and improved pre-existing ML solutions, adding new stages to pipelines and improving performance by implementing parallelization and cache-based technologies</li>
+                      <li class="statement">Revised, modularized, and updated old code bases to modern development standards, reducing operating costs and improving functionality.</li>
                     </ul>
                   </li>
-                  <li>
-                    <div class="work is-flex is-justify-content-space-between pb-0">
-                      <h4 class="is-inline">Softtek</h4>
-                      <div class="is-inline dates">
-                        <time class="has-text-grey start-date">2015-08-01</time><span> -</span>
-                        <time class="has-text-grey end-date">2017-04-15</time>
+                  <li class="timeline-item">
+                    <div class="timeline-header">
+                      <div class="timeline-titles">
+                        <h3 class="role-title">Back-end Developer</h3>
+                        <p class="org-name">Softtek</p>
+                      </div>
+                      <div class="date-pill">
+                        <time class="start-date">Aug 2015</time><span class="date-sep"> — </span>
+                        <time class="end-date">Apr 2017</time>
                       </div>
                     </div>
-                    <ul class="summary">
-                      <li class="statement">Designed and implemented testing suites for PostgreSQL consumer microservices and Python and C++ Middleware for REST APIs and gRPC.
- </li>
-                      <li class="statement">Automated and optimized business logic for the core marketing experiments, including A/B, Auto-Targeting, and Multivariate Testing.
- </li>
-                      <li class="statement">Assumed accountability for thoroughly documenting all facets of the projects I engaged with. </li>
+                    <ul class="summary-bullets">
+                      <li class="statement">Designed and implemented testing suites for PostgreSQL consumer microservices and Python and C++ Middleware for REST APIs and gRPC.</li>
+                      <li class="statement">Automated and optimized business logic for the core marketing experiments, including A/B, Auto-Targeting, and Multivariate Testing.</li>
+                      <li class="statement">Assumed accountability for thoroughly documenting all facets of the projects I engaged with.</li>
                     </ul>
                   </li>
                 </ul>
               </section>
             </article>
             <article class="education post-item-card">
-              <section class="content article-card-content p-4 pb-5">
-                <h2>Education</h2>
-                <ul class="educations">
-                  <li>
-                    <div class="is-flex is-justify-content-space-between pb-0">
-                      <h4 class="mb-0 is-inline"> AS Web Development</h4>
-                      <div class="dates is-inline">
-                        <time class="has-text-grey start-date">2021-09-01</time><span> -</span>
-                        <time class="has-text-grey end-date">2023-05-01</time>
+              <section class="content article-card-content">
+                <div class="section-heading-row"><span class="section-icon section-icon--violet" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+                  <h2>Education</h2>
+                </div>
+                <ul class="timeline-list educations">
+                  <li class="timeline-item">
+                    <div class="timeline-header">
+                      <div class="timeline-titles">
+                        <h3 class="role-title">AS in Web Development</h3>
+                        <p class="org-name">Humber College</p>
                       </div>
-                    </div>
-                    <div class="mb-2">
-                      <p class="mb-2 has-text-grey is-inline">Humber College</p>
+                      <div class="date-pill">
+                        <time class="start-date">Sep 2021</time><span class="date-sep"> — </span>
+                        <time class="end-date">May 2023</time>
+                      </div>
                     </div>
                   </li>
-                  <li>
-                    <div class="is-flex is-justify-content-space-between pb-0">
-                      <h4 class="mb-0 is-inline"> MSc Electrical &amp; Computer</h4>
-                      <div class="dates is-inline">
-                        <time class="has-text-grey start-date">2017-06-01</time><span> -</span>
-                        <time class="has-text-grey end-date">2019-07-01</time>
+                  <li class="timeline-item">
+                    <div class="timeline-header">
+                      <div class="timeline-titles">
+                        <h3 class="role-title">MSc in Electrical &amp; Computer</h3>
+                        <p class="org-name">National Polytechnic Institute</p>
                       </div>
-                    </div>
-                    <div class="mb-2">
-                      <p class="mb-2 has-text-grey is-inline">National Polytechnic Institute</p>
+                      <div class="date-pill">
+                        <time class="start-date">Jun 2017</time><span class="date-sep"> — </span>
+                        <time class="end-date">Jul 2019</time>
+                      </div>
                     </div>
                   </li>
-                  <li>
-                    <div class="is-flex is-justify-content-space-between pb-0">
-                      <h4 class="mb-0 is-inline"> BSc Electrical &amp; Computer Engineering</h4>
-                      <div class="dates is-inline">
-                        <time class="has-text-grey start-date">2012-08-12</time><span> -</span>
-                        <time class="has-text-grey end-date">2016-08-12</time>
+                  <li class="timeline-item">
+                    <div class="timeline-header">
+                      <div class="timeline-titles">
+                        <h3 class="role-title">BSc in Electrical &amp; Computer Engineering</h3>
+                        <p class="org-name">Politechnic University of Aguascalientes</p>
                       </div>
-                    </div>
-                    <div class="mb-2">
-                      <p class="mb-2 has-text-grey is-inline">Politechnic University of Aguascalientes</p>
+                      <div class="date-pill">
+                        <time class="start-date">Aug 2012</time><span class="date-sep"> — </span>
+                        <time class="end-date">Aug 2016</time>
+                      </div>
                     </div>
                   </li>
                 </ul>
               </section>
             </article>
             <article class="certifications post-item-card">
-              <section class="content article-card-content p-4 pb-5">
-                <h2>Certifications</h2>
-                <ul class="certifications">
-                  <li class="certification">
-                    <h4 class="mb-0">Certified Associate in Python Programming</h4>
-                    <div class="mb-2">
-                      <p>OpenEDG Python Institute</p>
-                    </div>
+              <section class="content article-card-content">
+                <div class="section-heading-row"><span class="section-icon" aria-hidden="true"><i class="fas fa-award"></i></span>
+                  <h2>Certifications</h2>
+                </div>
+                <ul class="cert-grid certifications">
+                  <li class="cert-card">
+                    <h3 class="cert-name">Certified Associate in Python Programming</h3>
+                    <p class="cert-issuer">OpenEDG Python Institute</p>
                   </li>
-                  <li class="certification">
-                    <h4 class="mb-0">C++ Certified Associate Programmer</h4>
-                    <div class="mb-2">
-                      <p>C++ Institute</p>
-                    </div>
+                  <li class="cert-card">
+                    <h3 class="cert-name">C++ Certified Associate Programmer</h3>
+                    <p class="cert-issuer">C++ Institute</p>
                   </li>
-                  <li class="certification">
-                    <h4 class="mb-0">AWS Certified Developer Associate</h4>
-                    <div class="mb-2">
-                      <p>Amazon Web Services</p>
-                    </div>
+                  <li class="cert-card">
+                    <h3 class="cert-name">AWS Certified Developer Associate</h3>
+                    <p class="cert-issuer">Amazon Web Services</p>
                   </li>
-                  <li class="certification">
-                    <h4 class="mb-0">AWS Certified Cloud Practitioner</h4>
-                    <div class="mb-2">
-                      <p>Amazon Web Services</p>
-                    </div>
+                  <li class="cert-card">
+                    <h3 class="cert-name">AWS Certified Cloud Practitioner</h3>
+                    <p class="cert-issuer">Amazon Web Services</p>
                   </li>
-                  <li class="certification">
-                    <h4 class="mb-0">MongoDB Certified Developer Associate Exam</h4>
-                    <div class="mb-2">
-                      <p>MongoDB University</p>
-                    </div>
+                  <li class="cert-card">
+                    <h3 class="cert-name">MongoDB Certified Developer Associate Exam</h3>
+                    <p class="cert-issuer">MongoDB University</p>
                   </li>
                 </ul>
               </section>
@@ -253,11 +249,10 @@
         </div>
       </article>
     </main>
-    <footer class="is-flex is-flex-direction-column is-align-items-center is-flex-shrink-0 is-family-serif">
+    <footer class="site-footer is-flex is-flex-direction-column is-align-items-center is-flex-shrink-0 is-hidden-print">
       <section class="sns-container has-text-centered"><a class="button is-dark no-hover" title="twitter" target="_blank" rel="noopener nofollow" href="//twitter.com/guidotorresmx"><i class="fa fa-brands fa-twitter icon is-flex"></i></a><a class="button is-dark no-hover" title="github" target="_blank" rel="noopener nofollow" href="//github.com/guidotorresmx"><i class="fa fa-brands fa-github icon is-flex"></i></a><a class="button is-dark no-hover" title="instagram" target="_blank" rel="noopener nofollow" href="//www.instagram.com/guidotorresmx"><i class="fa fa-brands fa-instagram icon is-flex"></i></a><a class="button is-dark no-hover" title="linkedin" target="_blank" rel="noopener nofollow" href="//www.linkedin.com/in/guidotorresmx"><i class="fa fa-brands fa-linkedin icon is-flex"></i></a><a class="button is-dark no-hover" title="facebook" target="_blank" rel="noopener nofollow" href="//www.facebook.com/guidotorresmx"><i class="fa fa-brands fa-facebook icon is-flex"></i></a><a class="button is-dark no-hover" title="mail" target="_blank" rel="noopener nofollow" href="mailto:marco@guidotorres.mx"><i class="fa fa-solid fa-envelope-open icon is-flex"></i></a><a class="button is-dark no-hover" title="whatsapp" target="_blank" rel="noopener nofollow" href="//wa.me/+16479066194"><i class="fa fa-brands fa-whatsapp icon is-flex"></i></a><a class="button is-dark no-hover" title="telegram" target="_blank" rel="noopener nofollow" href="//t.me/guidotorresmx"><i class="fa fa-brands fa-telegram icon is-flex"></i></a>
       </section>
-      <p class="text-center text-muted"><br>2023. guidotorresmx. All rights unreserved. Created by <a href="https://github.com/guidotorresmx">@guidotorresmx</a>. Source code can be found at <a href="https://github.com/guidotorresmx/resume">@guidotorresmx/landing</a> This site uses Gulp, Pug, Sass, and Bulma.</p>
-      <div></div><span></span>
+      <p class="footer-copy has-text-centered">guidotorresmx · Created by <a href="https://github.com/guidotorresmx" target="_blank" rel="noopener noreferrer">@guidotorresmx</a>. Source code at <a href="https://github.com/guidotorresmx/resume" target="_blank" rel="noopener noreferrer">@guidotorresmx/resume</a>. Built with Gulp, Pug &amp; Sass.</p>
     </footer>
   </body>
 </html>

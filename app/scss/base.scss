@@ -7,62 +7,145 @@
 @import "content";
 
 :root {
+  --primary-bg-color: #0b0c12;
+  --second-bg-color: #131622;
+  --third-bg-color: rgba(255, 255, 255, 0.05);
+  --primary-text-color: #f4f6fc;
+  --second-text-color: #a6aec4;
+  --muted-text-color: #798199;
+  --border-line-color: rgba(255, 255, 255, 0.08);
+  --border-line-color-2: rgba(255, 255, 255, 0.09);
+  --top-bar-bg-color: rgba(11, 12, 18, 0.78);
+  --accent-color-main: #f58a78;
+  --accent-color-sec: #9477f5;
+
   background: var(--primary-bg-color);
+  color-scheme: dark;
+
   body {
     margin: 0;
-    height: 100vh;
-    padding-top: 45px;
+    min-height: 100vh;
+    padding-top: 72px;
+    background: radial-gradient(
+        circle at 12% 10%,
+        rgba(245, 138, 120, 0.09),
+        transparent 38%
+      ),
+      radial-gradient(
+        circle at 88% 18%,
+        rgba(148, 119, 245, 0.11),
+        transparent 42%
+      ),
+      var(--primary-bg-color);
+    color: var(--primary-text-color);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+      sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+
     a {
       color: inherit;
+      transition: color 0.2s ease, opacity 0.2s ease;
+
       &:hover,
       &:hover .iconfont {
         text-decoration: none;
-        color: $activeColor !important;
+        color: var(--accent-color-main) !important;
       }
     }
+
     .tag.post-item-tag {
-      font-weight: bold;
-      color: $accent-color-main;
+      display: inline-flex;
+      align-items: center;
+      height: auto;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      line-height: 1.3;
+      color: #ffd4cc;
       font-style: normal;
-      border-radius: 10px;
-      background: transparent;
-      border: 2px solid $accent-color-main;
-    }
-    .button.is-default {
-      height: 40px;
-      border: none;
-      border-radius: $borderRadius;
-      color: var(--second-text-color);
-      background: var(--third-bg-color);
-    }
-    > main {
-      flex-grow: 2;
-      flex-basis: 0;
-    }
-    > footer {
-      margin: 0 30px;
-      padding: 20px 0;
-      border-top: 1px solid rgba(0, 0, 0, 0.05);
-      .sns-container .iconfont {
-        margin: 0 5px;
-        font-size: 30px;
-        background-color: #eee;
-        border-radius: 50%;
+      border-radius: 999px;
+      background: rgba(245, 138, 120, 0.1);
+      border: 1px solid rgba(245, 138, 120, 0.28);
+      white-space: normal;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+
+      &:hover {
+        background: rgba(245, 138, 120, 0.18);
+        border-color: rgba(245, 138, 120, 0.5);
       }
-      .sns-container .fa {
-        margin: 0 5px;
-        font-size: 1.25rem;
-        border-radius: 50%;
+
+      &.tag--violet {
+        color: #dfd6ff;
+        background: rgba(148, 119, 245, 0.12);
+        border-color: rgba(148, 119, 245, 0.3);
+
+        &:hover {
+          background: rgba(148, 119, 245, 0.2);
+          border-color: rgba(148, 119, 245, 0.55);
+        }
+      }
+    }
+
+    > main.resume-main {
+      flex: 1 0 auto;
+    }
+
+    > footer.site-footer {
+      margin: 32px 0 0;
+      padding: 28px 24px 36px;
+      border-top: 1px solid var(--border-line-color);
+      background: rgba(11, 12, 18, 0.7);
+      gap: 14px;
+
+      .sns-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+
+        .fa {
+          margin: 0;
+          font-size: 1.05rem;
+        }
       }
 
       section.sns-container a.button.is-dark {
-        background-color: var(--primary-bg-color);
-        &:hover,
-        &:hover .iconfont {
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        border-radius: 10px;
+        background-color: rgba(255, 255, 255, 0.04);
+        border: 1px solid var(--border-line-color);
+        color: var(--second-text-color);
+        transition: transform 0.2s ease, color 0.2s ease,
+          border-color 0.2s ease, background-color 0.2s ease;
+
+        &:hover {
+          transform: translateY(-2px);
+          background-color: rgba(245, 138, 120, 0.12);
+          border-color: rgba(245, 138, 120, 0.4);
+          color: var(--accent-color-main) !important;
+
           i {
-            text-decoration: none;
-            color: $activeColor !important;
-            animation: bounce 1s ease infinite;
+            color: var(--accent-color-main) !important;
+          }
+        }
+      }
+
+      .footer-copy {
+        font-size: 0.86rem;
+        color: var(--muted-text-color);
+        margin: 0;
+
+        a {
+          color: var(--second-text-color);
+          text-decoration: underline;
+          text-decoration-color: rgba(255, 255, 255, 0.2);
+          text-underline-offset: 3px;
+
+          &:hover {
+            color: var(--accent-color-main) !important;
           }
         }
       }

@@ -1,45 +1,64 @@
-section.column
+- var formatDate = function(d) {
+-   if (!d) return 'Present';
+-   var parts = d.split('-');
+-   var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+-   if (parts.length >= 2) {
+-     var m = parseInt(parts[1], 10);
+-     if (!isNaN(m) && m >= 1 && m <= 12) return months[m - 1] + ' ' + parts[0];
+-   }
+-   return d;
+- }
+
+section.column.resume-content-col
     article.work-history.post-item-card
-        section.content.article-card-content.p-4.pb-5
-            h2 Work History
-            ul.works
+        section.content.article-card-content
+            .section-heading-row
+                span.section-icon(aria-hidden="true")
+                    i.fas.fa-briefcase
+                h2 Work Experience
+            ul.timeline-list.works
                 each work in sections.work.items
-                    li
-                        .work.is-flex.is-justify-content-space-between.pb-0
-                            h4.is-inline #{work.name}
-                            .is-inline.dates
-                                time.has-text-grey.start-date #{work.date.start}
-                                span  -
-                                time.has-text-grey.end-date #{work.date.end}
-                        ul.summary
+                    li.timeline-item
+                        .timeline-header
+                            .timeline-titles
+                                h3.role-title #{work.position || work.name}
+                                if work.position
+                                    p.org-name #{work.name}
+                            .date-pill
+                                time.start-date #{formatDate(work.date.start)}
+                                span.date-sep  — 
+                                time.end-date #{formatDate(work.date.end)}
+                        ul.summary-bullets
                             each statement in work.summary.split("- ").slice(1)
-                                li.statement #{statement} 
+                                if statement.trim()
+                                    li.statement #{statement.trim()}
 
     article.education.post-item-card
-        section.content.article-card-content.p-4.pb-5
-            h2 Education
-            ul.educations
+        section.content.article-card-content
+            .section-heading-row
+                span.section-icon.section-icon--violet(aria-hidden="true")
+                    i.fas.fa-graduation-cap
+                h2 Education
+            ul.timeline-list.educations
                 each education in sections.education.items
-                    li
-                        .is-flex.is-justify-content-space-between.pb-0
-                            h4.mb-0.is-inline  #{education.degree} #{education.area}
-
-                            .dates.is-inline
-                                time.has-text-grey.start-date #{education.date.start}
-                                span  -
-                                time.has-text-grey.end-date #{education.date.end}
-                        .mb-2
-                            p.mb-2.has-text-grey.is-inline #{education.institution}
-    
-                    
-                        
+                    li.timeline-item
+                        .timeline-header
+                            .timeline-titles
+                                h3.role-title #{education.degree} in #{education.area}
+                                p.org-name #{education.institution}
+                            .date-pill
+                                time.start-date #{formatDate(education.date.start)}
+                                span.date-sep  — 
+                                time.end-date #{formatDate(education.date.end)}
 
     article.certifications.post-item-card
-        section.content.article-card-content.p-4.pb-5
-            h2 Certifications
-            ul.certifications
+        section.content.article-card-content
+            .section-heading-row
+                span.section-icon(aria-hidden="true")
+                    i.fas.fa-award
+                h2 Certifications
+            ul.cert-grid.certifications
                 each certification in sections.certifications.items
-                    li.certification
-                        h4.mb-0 #{certification.name}
-                        .mb-2
-                            p #{certification.issuer}
+                    li.cert-card
+                        h3.cert-name #{certification.name}
+                        p.cert-issuer #{certification.issuer}

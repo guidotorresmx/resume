@@ -1,10 +1,8 @@
-nav.header-widget.navbar.is-fixed-top.is-hidden-print.is-dark#navbar.active(role='navigation' aria-label='main navigation')
+nav.header-widget.navbar.is-fixed-top.is-hidden-print.is-dark#navbar(role='navigation' aria-label='main navigation')
   .navbar-brand.is-dark
-    a.navbar-item.has-text-centered-mobile.is-dark(href='https://www.guidotorres.mx')
+    a.navbar-item.brand-link.is-dark(href='https://www.guidotorres.mx')
       include logo
-
-    a.navbar-item.has-text-centered-mobile.is-dark.is-flex.is-flex-shrink-1.is-flex-grow-5.is-justify-content-center(href='https://www.guidotorres.mx')  
-      | guidotorresmx
+      span.brand-name guidotorresmx
     a.navbar-burger.burger.is-dark(role='button' aria-label='menu' aria-expanded='false' data-target='navbar-main')
       span(aria-hidden='true')
       span(aria-hidden='true')
@@ -12,20 +10,20 @@ nav.header-widget.navbar.is-fixed-top.is-hidden-print.is-dark#navbar.active(role
 
   #navbar-main.navbar-menu.is-dark
     .navbar-start.has-text-centered-touch.is-dark
-      a.navbar-item.is-dark(href='https://www.guidotorres.mx/blog')
+      a.navbar-item.nav-pill.is-dark(href='https://www.guidotorres.mx/blog')
         | Blog
-      a.navbar-item.is-dark(href='https://www.guidotorres.mx/blog/about')
+      a.navbar-item.nav-pill.is-dark(href='https://www.guidotorres.mx/blog/about')
         | About
-      a.navbar-item.is-dark(href='https://www.guidotorres.mx/resume')
+      a.navbar-item.nav-pill.is-active-nav.is-dark(href='https://www.guidotorres.mx/resume')
         | Resume
-      a.navbar-item.is-dark#download-button.is-flex.is-justify-content-center(href='./assets/resume.pdf', download="MarcoGuido_Resume.pdf")
-        span.tag.post-item-tag.is-flex.is-justify-content-center.is-inline
-          i.fas.fa-file-download.icon.is-flex
-      span.navbar-item
-      span.navbar-item.is-dark.is-spaced
-        block topic
+      a.navbar-item.nav-pill.is-dark(href='https://www.guidotorres.mx/landing/')
+        | Demo
 
     .navbar-end.has-text-centered-mobile.is-size-6-mobile.is-dark.is-spaced
+      .navbar-item.is-dark
+        a.download-pill#download-button(href='./assets/resume.pdf', download="MarcoGuido_Resume.pdf", title="Download Resume PDF")
+          i.fas.fa-file-arrow-down(aria-hidden="true")
+          span Download PDF
       .navbar-item.is-dark
         .field.is-grouped.is-grouped-centered.is-dark
           include sns

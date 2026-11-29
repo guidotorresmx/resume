@@ -1,45 +1,71 @@
-- var website = basics.email.split("@")[1] 
-aside.general-info.column.is-4-tablet.is-3-widescreen
-    main.aside-card-container.profile.highlight
-        h3.username.has-text-weight-bold #{basics.name} 
-        h3.has-text-weight-bold <em> #{basics.headline} </em>
-    main.aside-card-container.contact.highlight
-        h4.has-text-weight-bold Contact
-        div.highlight
-            h4 Address
-            p.has-text-right#address #{basics.location.city}, #{basics.location.region}
-            h4 Phone
-            p.has-text-right#phone 
-                a(title="Phone number" href='tel:' + basics.phone) #{basics.phone} 
-            h4 E-mail
-            p.has-text-right#email 
-                a(title="Email" href="mailto:" + basics.email) #{basics.email}
-            h4 Linkedin
-            p.has-text-right#linkedin 
-                a(title="LinkedIn" href="https://www.linkedin.com/in/" + basics.profiles[0].username) /#{basics.profiles[0].username}
-            h4 Website & Blog
-            p.has-text-right#website 
-                a(title="Website" href="https://www." + website ) | #{website}
-            p.has-text-right#blog 
-                a(title="Blog" href="https://www." + website + "/blog") | #{website}/blog
-    main.aside-card-container.summary.highlight
-        h4.has-text-weight-bold Summary
-        div.highlight
-            p.has-text-justified.highlight #{basics.summary.split("*").join("")}
-    main.aside-card-container.skills.highlight
-        h4.has-text-weight-bold Skills
-        ul.skills
-            each skill in sections.skills.items
-                li.skill
-                    h4 #{skill.name}
-                        ul.has-text-centered
-                            each s in skill.level.split(",")
-                                span.tag.post-item-tag #{s}
+- var website = basics.email.split("@")[1]
+- var initials = basics.name.split(" ").map(function(n){ return n[0]; }).join("").slice(0, 2)
+aside.general-info.column.is-4-tablet.is-4-desktop.is-3-widescreen
+    section.aside-card-container.profile-card
+        .profile-header
+            .profile-avatar(aria-hidden="true") #{initials}
+            .profile-titles
+                h1.username #{basics.name}
+                p.headline #{basics.headline}
+                p.location-line
+                    i.fas.fa-location-dot(aria-hidden="true")
+                    span  #{basics.location.city}, #{basics.location.region} · #{basics.location.postalCode}
+        .profile-actions.is-hidden-print
+            a.resume-cta.resume-cta--primary(href='./assets/resume.pdf', download="MarcoGuido_Resume.pdf")
+                i.fas.fa-download(aria-hidden="true")
+                span Download PDF
+            button.resume-cta.resume-cta--secondary(type="button", onclick="window.print()")
+                i.fas.fa-print(aria-hidden="true")
+                span Print
 
-    main.aside-card-container.interests.highlight
-        h4.has-text-weight-bold Interests
-        ul.has-text-centered.highlight#interests
+    section.aside-card-container.summary-card
+        h3.card-section-title Summary
+        p.summary-text #{basics.summary.replace(/\*\*/g, "")}
+
+    section.aside-card-container.contact-card
+        h3.card-section-title Contact
+        ul.contact-list
+            li.contact-row
+                span.contact-label Location
+                span.contact-value#address #{basics.location.city}, #{basics.location.region}
+            li.contact-row
+                span.contact-label Phone
+                a.contact-value#phone(title="Phone number" href='tel:' + basics.phone) #{basics.phone}
+            li.contact-row
+                span.contact-label Email
+                a.contact-value#email(title="Email" href="mailto:" + basics.email) #{basics.email}
+            li.contact-row
+                span.contact-label LinkedIn
+                a.contact-value#linkedin(title="LinkedIn" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/" + basics.profiles[0].username) /#{basics.profiles[0].username}
+            li.contact-row
+                span.contact-label Website
+                a.contact-value#website(title="Website" target="_blank" rel="noopener noreferrer" href="https://www." + website) #{website}
+            li.contact-row
+                span.contact-label Blog
+                a.contact-value#blog(title="Blog" target="_blank" rel="noopener noreferrer" href="https://www." + website + "/blog") #{website}/blog
+
+    section.aside-card-container.skills-card
+        h3.card-section-title Skills
+        .skills-groups
+            each skill in sections.skills.items
+                .skill-group
+                    h4.skill-category #{skill.name}
+                    .tag-cloud
+                        each s in skill.level.split(",")
+                            if s.trim()
+                                span.tag.post-item-tag #{s.trim()}
+
+    if sections.languages && sections.languages.items && sections.languages.items.length
+        section.aside-card-container.languages-card
+            h3.card-section-title Languages
+            ul.language-list
+                each langItem in sections.languages.items
+                    li.language-row
+                        span.language-name #{langItem.name}
+                        span.language-level #{langItem.level}
+
+    section.aside-card-container.interests-card
+        h3.card-section-title Interests
+        .tag-cloud#interests
             each interest in sections.interests.items
-                li.interest
-                    span.tag.post-item-tag #{interest.name}
-                
+                span.tag.post-item-tag.tag--violet #{interest.name}

@@ -7,9 +7,7 @@ import gulpData from "gulp-data";
 import fs from "fs";
 const sass = gulpSass(dartSass);
 
-import terser from "gulp-terser";
 import pug from "gulp-pug";
-import image from "gulp-image";
 import { create as bsCreate } from "browser-sync";
 const browserSync = bsCreate();
 
@@ -44,19 +42,17 @@ function pugTask() {
 
 // JavaScript Task
 function jsTask() {
-  return (
-    src("app/js/**.js", { sourcemaps: true, allowEmpty: true })
-      //.pipe(terser())
-      .pipe(dest("docs/js", { sourcemaps: "." }))
+  return src("app/js/**.js", { sourcemaps: true, allowEmpty: true }).pipe(
+    dest("docs/js", { sourcemaps: "." })
   );
 }
 
 function imgTask() {
-  return src("app/images/*").pipe(image()).pipe(dest("docs/assets"));
+  return src("app/images/*", { allowEmpty: true }).pipe(dest("docs/assets"));
 }
 
 function assetsTask() {
-  return gulp.src("app/assets/*").pipe(gulp.dest("docs/assets"));
+  return gulp.src("app/assets/*", { allowEmpty: true }).pipe(gulp.dest("docs/assets"));
 }
 
 // Browsersync Tasks
@@ -88,14 +84,14 @@ function watchTask() {
   );
 }
 
-// Default Gulp task
-export default series(
+export const build = series(
   cssTask,
   scssTask,
   assetsTask,
   jsTask,
   pugTask,
-  imgTask,
-  browsersyncServe,
-  watchTask
+  imgTask
 );
+
+// Default Gulp task
+export default series(build, browsersyncServe, watchTask);
