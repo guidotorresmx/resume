@@ -3,7 +3,8 @@
 aside.general-info.column.is-4-tablet.is-4-desktop.is-3-widescreen
     section.aside-card-container.profile-card
         .profile-header
-            .profile-avatar(aria-hidden="true") #{initials}
+            .profile-avatar
+                img(src= (basics.photo && basics.photo.url) || './assets/avatar.jpg', alt= basics.name)
             .profile-titles
                 h1.username #{basics.name}
                 p.headline #{basics.headline}

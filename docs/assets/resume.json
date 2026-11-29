@@ -4,7 +4,7 @@
     "email": "marco@guidotorres.mx",
     "phone": "",
     "photo": {
-      "url": "",
+      "url": "./assets/avatar.jpg",
       "filters": {
         "size": 128,
         "shape": "circle",
