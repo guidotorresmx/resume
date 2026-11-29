@@ -94,8 +94,26 @@
 }
 
 .resume-cta--primary {
-  color: #0b0c12 !important;
-  background: linear-gradient(135deg, #f58a78 0%, #9477f5 100%);
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #d85a4a 0%, #6d46e8 100%);
+  border-color: rgba(255, 255, 255, 0.18);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.32);
+  box-shadow: 0 8px 22px -6px rgba(109, 70, 232, 0.55);
+}
+.resume-cta--primary i,
+.resume-cta--primary span {
+  color: #ffffff !important;
+}
+.resume-cta--primary:hover, .resume-cta--primary:focus-visible {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #e26756 0%, #7c56f2 100%);
+  border-color: rgba(255, 255, 255, 0.32);
+  box-shadow: 0 10px 26px -5px rgba(124, 86, 242, 0.65);
+}
+.resume-cta--primary:hover i,
+.resume-cta--primary:hover span, .resume-cta--primary:focus-visible i,
+.resume-cta--primary:focus-visible span {
+  color: #ffffff !important;
 }
 
 .resume-cta--secondary {

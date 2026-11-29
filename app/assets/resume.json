@@ -2,7 +2,7 @@
   "basics": {
     "name": "Marco Guido",
     "email": "marco@guidotorres.mx",
-    "phone": "+1 (647) 906 6194",
+    "phone": "",
     "photo": {
       "url": "",
       "filters": {
@@ -17,11 +17,11 @@
     "website": "",
     "headline": "Back-end Developer",
     "location": {
-      "city": "Toronto",
-      "region": "ON",
+      "city": "Katy",
+      "region": "TX",
       "address": "",
-      "country": "(willing to relocate)",
-      "postalCode": "Canada"
+      "country": "USA",
+      "postalCode": "USA"
     },
     "profiles": [
       {
