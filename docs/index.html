@@ -16,8 +16,8 @@
     <script src="./js/nav.js" defer></script>
   </head>
   <body class="is-flex is-flex-direction-column">
-    <nav class="header-widget navbar is-fixed-top is-hidden-print is-dark" id="navbar" role="navigation" aria-label="main navigation">
-      <div class="navbar-brand is-dark"><a class="navbar-item brand-link is-dark" href="https://www.guidotorres.mx">
+    <nav class="site-nav is-hidden-print" id="navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-inner"><a class="nav-brand" href="https://www.guidotorres.mx">
           <svg id="logo-brand" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 500 411">
             <defs>
               <style>.cls-1{fill:#f58a78;}.cls-2{fill:#9477f5;}.cls-3{fill:#825ff5;}.cls-4{fill:#7047f5;}</style>
@@ -34,16 +34,14 @@
             <g id="arrow3">
               <path class="cls-4" d="M443.26,155.92,393.73,9.09a11.88,11.88,0,0,0-15.06-7.46L271.33,37.84,231.84,51.16a11.88,11.88,0,0,0-7.46,15.06l3.4,10.08a174.84,174.84,0,0,1,17.63,12,11.75,11.75,0,0,0,10.94,1.77L300.08,75.3l50.54-17a11.87,11.87,0,0,1,15.05,7.46L400.93,170.2A11.87,11.87,0,0,0,416,177.66L435.81,171A11.88,11.88,0,0,0,443.26,155.92Z"></path>
             </g>
-          </svg><span class="brand-name">guidotorresmx</span></a><a class="navbar-burger burger is-dark" role="button" aria-label="menu" aria-expanded="false" data-target="navbar-main"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></a></div>
-      <div class="navbar-menu is-dark" id="navbar-main">
-        <div class="navbar-start has-text-centered-touch is-dark"><a class="navbar-item nav-pill is-dark" href="https://www.guidotorres.mx/blog">Blog</a><a class="navbar-item nav-pill is-dark" href="https://www.guidotorres.mx/blog/about">About</a><a class="navbar-item nav-pill is-active-nav is-dark" href="https://www.guidotorres.mx/resume">Resume</a><a class="navbar-item nav-pill is-dark" href="https://www.guidotorres.mx/landing/">Demo</a></div>
-        <div class="navbar-end has-text-centered-mobile is-size-6-mobile is-dark is-spaced">
-          <div class="navbar-item is-dark"><a class="download-pill" id="download-button" href="./assets/resume.pdf" download="MarcoGuido_Resume.pdf" title="Download Resume PDF"><i class="fas fa-file-arrow-down" aria-hidden="true"></i><span>Download PDF</span></a></div>
-          <div class="navbar-item is-dark">
-            <div class="field is-grouped is-grouped-centered is-dark"><a class="button is-dark no-hover" title="twitter" target="_blank" rel="noopener nofollow" href="//twitter.com/guidotorresmx"><i class="fa fa-brands fa-twitter icon is-flex"></i></a><a class="button is-dark no-hover" title="github" target="_blank" rel="noopener nofollow" href="//github.com/guidotorresmx"><i class="fa fa-brands fa-github icon is-flex"></i></a><a class="button is-dark no-hover" title="instagram" target="_blank" rel="noopener nofollow" href="//www.instagram.com/guidotorresmx"><i class="fa fa-brands fa-instagram icon is-flex"></i></a><a class="button is-dark no-hover" title="linkedin" target="_blank" rel="noopener nofollow" href="//www.linkedin.com/in/guidotorresmx"><i class="fa fa-brands fa-linkedin icon is-flex"></i></a><a class="button is-dark no-hover" title="facebook" target="_blank" rel="noopener nofollow" href="//www.facebook.com/guidotorresmx"><i class="fa fa-brands fa-facebook icon is-flex"></i></a><a class="button is-dark no-hover" title="mail" target="_blank" rel="noopener nofollow" href="mailto:marco@guidotorres.mx"><i class="fa fa-solid fa-envelope-open icon is-flex"></i></a><a class="button is-dark no-hover" title="whatsapp" target="_blank" rel="noopener nofollow" href="//wa.me/+16479066194"><i class="fa fa-brands fa-whatsapp icon is-flex"></i></a><a class="button is-dark no-hover" title="telegram" target="_blank" rel="noopener nofollow" href="//t.me/guidotorresmx"><i class="fa fa-brands fa-telegram icon is-flex"></i></a>
-            </div>
-          </div>
-        </div>
+          </svg><span>guidotorresmx</span></a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></button>
+        <ul class="nav-links" id="nav-menu">
+          <li><a class="nav-link" href="https://www.guidotorres.mx/blog/">Blog</a></li>
+          <li><a class="nav-link" href="https://www.guidotorres.mx/blog/about/">About</a></li>
+          <li><a class="nav-link is-active" href="https://www.guidotorres.mx/resume" aria-current="page">Resume</a></li>
+          <li><a class="nav-link" href="https://www.guidotorres.mx/landing/">Demo</a></li>
+        </ul>
       </div>
     </nav>
     <main class="resume-main">
